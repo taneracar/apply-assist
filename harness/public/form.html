@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Software Engineer at Example Co</title>
+<style>body{font:14px system-ui;padding:12px;color:#222}label{display:block;margin-top:8px}input,select{width:100%;max-width:360px;padding:4px}h3{margin:18px 0 4px}</style>
+</head><body><div id="f"></div>
+<script>fetch("./workday-style.html").then(r=>r.text()).then(t=>{document.getElementById("f").innerHTML=t;parent.postMessage("form-ready","*")})</script>
+</body></html>

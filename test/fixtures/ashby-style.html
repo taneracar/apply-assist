@@ -1,0 +1,22 @@
+<form>
+  <div class="field"><div id="l-name">Name</div><input aria-labelledby="l-name" required aria-required="true"></div>
+  <div class="field"><div id="l-pref">Preferred First Name</div><input aria-labelledby="l-pref"></div>
+  <div class="field"><div id="l-email">Email</div><input type="email" aria-labelledby="l-email" required></div>
+  <div class="field"><div id="l-loc">Location</div><input role="combobox" aria-autocomplete="list" aria-labelledby="l-loc"></div>
+  <div class="field">
+    <div class="question">Are you authorized to work in the US without restriction?</div>
+    <div><label><input type="radio" name="auth" value="a">Yes</label><label><input type="radio" name="auth" value="b">No</label></div>
+  </div>
+  <div class="field">
+    <fieldset><legend>Do you require visa sponsorship now or in the future?</legend>
+      <label><input type="radio" name="spons" value="y">Yes</label>
+      <label><input type="radio" name="spons" value="n">No</label></fieldset>
+  </div>
+  <div class="field"><div id="l-start">Earliest start date</div><input type="date" aria-labelledby="l-start"></div>
+  <div class="field"><div id="l-react">How many years of experience do you have with React?</div><input type="number" aria-labelledby="l-react"></div>
+  <div class="field"><div id="l-pron">Pronouns</div><input aria-labelledby="l-pron"></div>
+  <div class="field"><div id="l-sal">What are your salary expectations?</div><input aria-labelledby="l-sal"></div>
+  <div class="field" hidden><div id="l-hid">Hidden email</div><input type="email" aria-labelledby="l-hid"></div>
+  <div class="field" style="display:none"><label>Also hidden <input name="phone2"></label></div>
+  <input type="hidden" name="csrf" value="x">
+</form>

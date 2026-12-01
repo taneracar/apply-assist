@@ -1,0 +1,22 @@
+<form id="application">
+  <h2>Apply for this job</h2>
+  <div><label for="first_name">First Name<span>*</span></label><input id="first_name" name="job_application[first_name]" required></div>
+  <div><label for="last_name">Last Name<span>*</span></label><input id="last_name" name="job_application[last_name]" required></div>
+  <div><label for="email">Email<span>*</span></label><input id="email" type="text" name="job_application[email]" required></div>
+  <div><label for="phone">Phone</label><input id="phone" name="job_application[phone]"></div>
+  <div><label for="resume">Resume/CV</label><input id="resume" type="file"></div>
+  <div><label for="q1">LinkedIn Profile</label><input id="q1" name="job_application[answers][0][text_value]"></div>
+  <div><label for="q2">Website</label><input id="q2"></div>
+  <div><label for="q3">Are you legally authorized to work in the United States?</label>
+    <select id="q3"><option value="">Select...</option><option value="1">Yes</option><option value="0">No</option></select></div>
+  <div><label for="q4">Will you now or in the future require sponsorship for employment visa status?</label>
+    <select id="q4"><option value="">Select...</option><option value="1">Yes</option><option value="0">No</option></select></div>
+  <div><label for="q5">How did you hear about this job?</label><input id="q5"></div>
+  <div><label for="q6">Why do you want to work here?</label><textarea id="q6"></textarea></div>
+  <h3>Voluntary Self-Identification</h3>
+  <div><label for="gender">Gender</label><select id="gender"><option value="">Select...</option><option>Male</option><option>Female</option><option>Decline To Self Identify</option></select></div>
+  <div><label for="hispanic">Are you Hispanic/Latino?</label><select id="hispanic"><option value="">Select...</option><option>Yes</option><option>No</option></select></div>
+  <div><label for="veteran">Veteran Status</label><select id="veteran"><option value="">Select...</option><option>I am not a protected veteran</option></select></div>
+  <div><label for="disability">Disability Status</label><select id="disability"><option value="">Select...</option><option>No, I do not have a disability</option></select></div>
+  <button type="submit">Submit Application</button>
+</form>
